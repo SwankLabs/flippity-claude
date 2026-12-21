@@ -10,7 +10,7 @@
   "homepage": "https://www.flippityboard.com",
   "repository": "https://github.com/SwankLabs/flippity-claude",
   "license": "LicenseRef-Proprietary",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/SwankLabs/flippity-claude#readme",
   "supportUrl": "https://www.flippityboard.com/getting-started",
   "privacyPolicyUrl": "https://www.flippityboard.com/privacy",
