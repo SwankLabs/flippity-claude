@@ -1,0 +1,18 @@
+{
+  "name": "flippity",
+  "version": "1.0.3",
+  "description": "Create boards, playlists and motion signs with saved brand colors and logos. Requires Flippity Business or Complimentary access.",
+  "author": {
+    "name": "Swank Labs LLC",
+    "email": "info@flippityboard.com",
+    "url": "https://www.flippityboard.com"
+  },
+  "homepage": "https://www.flippityboard.com",
+  "repository": "https://github.com/SwankLabs/flippity-claude",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/SwankLabs/flippity-claude#readme",
+  "supportUrl": "https://www.flippityboard.com/getting-started",
+  "privacyPolicyUrl": "https://www.flippityboard.com/privacy",
+  "termsOfServiceUrl": "https://www.flippityboard.com/terms"
+}

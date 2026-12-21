@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flippity": {
+      "type": "http",
+      "url": "https://www.flippityboard.com/api/mcp"
+    }
+  }
+}
