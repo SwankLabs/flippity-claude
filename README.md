@@ -14,6 +14,10 @@ Create split-flap boards, playlists and animated signs in Claude. The Flippity B
 - “Create a landscape Groovy sign for the lobby using my saved brand colors and the Silk style.”
 - “Find Morning specials and change the latte price to $6. Keep it private.”
 
+## Review and download
+
+Ask Claude to preview a saved design. Compatible clients can show playback controls in chat. The preview uses local fonts and omits images and live feeds. Use the private link for the full design. Make Reel and Make square request separate versions. Board proportions are approximate. Download opens export settings in Flippity for your confirmation. Sign in on Flippity if prompted. Never send passwords or codes in chat.
+
 ## Data and permissions
 
 Claude sends the tool inputs needed for your request to Flippity, such as design text, settings and project IDs. The connector can return saved project names, workspace labels, design text and settings across your workspaces. Optional permissions let Claude save changes, read brand colors and logo references, and request review links for screen updates. Logo image files stay in Flippity.
